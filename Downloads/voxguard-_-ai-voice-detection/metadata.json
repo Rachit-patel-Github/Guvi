@@ -1,0 +1,7 @@
+{
+  "name": "VoxGuard | AI Voice Detection",
+  "description": "A sophisticated AI-powered forensic audio analysis tool that detects potential synthetic voices and deepfakes using Gemini's advanced multimodal reasoning capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
